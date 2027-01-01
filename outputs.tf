@@ -74,6 +74,10 @@ output "zero_trust_access_infrastructure_targets_lookup_result" {
   description = "Map of result values across all zero_trust_access_infrastructure_targets_lookup, keyed the same as var.zero_trust_access_infrastructure_targets_lookup except keys with no result are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_access_infrastructure_targets.zero_trust_access_infrastructure_targets_lookup : k => v.result if v.result != null && length(v.result) > 0 }
 }
+output "zero_trust_access_infrastructure_targets_lookup_tag" {
+  description = "Map of tag values across all zero_trust_access_infrastructure_targets_lookup, keyed the same as var.zero_trust_access_infrastructure_targets_lookup except keys with no tag are omitted"
+  value       = { for k, v in data.cloudflare_zero_trust_access_infrastructure_targets.zero_trust_access_infrastructure_targets_lookup : k => v.tag if v.tag != null && length(v.tag) > 0 }
+}
 output "zero_trust_access_infrastructure_targets_lookup_target_ids" {
   description = "Map of target_ids values across all zero_trust_access_infrastructure_targets_lookup, keyed the same as var.zero_trust_access_infrastructure_targets_lookup except keys with no target_ids are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_access_infrastructure_targets.zero_trust_access_infrastructure_targets_lookup : k => v.target_ids if v.target_ids != null && length(v.target_ids) > 0 }

@@ -20,6 +20,7 @@ Optional:
     - modified_after
     - modified_before
     - order
+    - tag
     - target_ids
     - virtual_network_id
 EOT
@@ -43,6 +44,7 @@ EOT
     modified_after     = optional(string)
     modified_before    = optional(string)
     order              = optional(string)
+    tag                = optional(list(string))
     target_ids         = optional(list(string))
     virtual_network_id = optional(string)
   }))

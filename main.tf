@@ -19,6 +19,7 @@ data "cloudflare_zero_trust_access_infrastructure_targets" "zero_trust_access_in
   modified_after     = each.value.modified_after
   modified_before    = each.value.modified_before
   order              = each.value.order
+  tag                = each.value.tag
   target_ids         = each.value.target_ids
   virtual_network_id = each.value.virtual_network_id
 }
